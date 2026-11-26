@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>SPA Race</title>
+</head>
+<body>
+  <div>
+    <label><input type="radio" name="mode" value="naive" checked /> naive</label>
+    <label><input type="radio" name="mode" value="fixed" /> fixed</label>
+  </div>
+
+  <div>
+    <input id="search-input" type="text" />
+    <input id="delay-input" type="number" min="0" value="0" />
+  </div>
+
+  <div>
+    <button type="button" id="btn-race">Race</button>
+    <button type="button" id="btn-race-5x">Race x5</button>
+    <button type="button" id="btn-reverse">Reverse</button>
+    <button type="button" id="btn-stale-err">Stale err</button>
+    <button type="button" id="btn-empty">Empty</button>
+    <button type="button" id="btn-500">500</button>
+    <button type="button" id="btn-broken">Broken JSON</button>
+    <button type="button" id="btn-bad-struct">Bad structure</button>
+    <button type="button" id="btn-net-err">Network err</button>
+    <button type="button" id="btn-clear-log">Clear log</button>
+  </div>
+
+  <div id="status"></div>
+  <div id="view-meta"></div>
+  <ul id="results"></ul>
+  <div id="summary"></div>
+
+  <pre id="log-body"></pre>
+
+  <script src="/app.js"></script>
+</body>
+</html>
